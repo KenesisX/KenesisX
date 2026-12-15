@@ -43,15 +43,15 @@
 
 ```yaml
 name:       Jordan Kniffen   # a.k.a. Kenesis_X
-company:    Strikeback Tech LLC   # satellite of CYA LLC
+company:    Strikeback Tech 
 based_in:   Red Feather Lakes, Northern Colorado, USA
 role:       Founder & Lead Security Engineer
-title:      Offensive Security Engineer | Hardware & RF Security | Embedded Developer
+title:      Offensive Security Engineer | Hardware & RF Security | Embedded Developer | Full Stack Engineer | Ethical Pentester
 focus:      [physical pentesting, red teaming, social engineering, SDR / RF, IoT & firmware, tool development]
 hardware:   [Raspberry Pi 5, Pi Zero 2 W, ESP32 / ESP8266, M5Stack Cardputer, CYD, RP2040, HackRF One, RTL-SDR V4, Flipper Zero, Proxmark3, CC1101, NRF24, Alfa AWUS036AC]
-os:         [Kali, Kali NetHunter, Parrot, Athena, BlackArch, Raspberry Pi OS, custom ARM64 images]
+os:         [Kali, Kali NetHunter, Parrot, Athena, Kodachi, BlackArch, Raspberry Pi OS, custom ARM64 images]
 also:       RYT-200 certified yoga teacher (ISSA, Feb 2025)
-motto:      "If the tool doesn't exist, build it. If it isn't in scope, don't touch it."
+motto:      "Know thy foe"
 ```
 
 I run **[Strikeback Tech](https://strikebacktech.com)**, a physical penetration testing and red team firm in Northern Colorado. My job is the gap most companies never test: the place where **a locked door, a camera, a badge reader and the person at the front desk** meet the network behind them, dismantle modify change disrupt damage delete and design. 
