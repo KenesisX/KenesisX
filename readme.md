@@ -71,14 +71,14 @@ I run **[Strikeback Tech](https://strikebacktech.com)**, a physical penetration 
 - **Camera defeat** and CCTV blind-spot mapping, infared jamming, deauthentication, jammming, poisening
 - **NFC / RFID badge cloning** (Proxmark3, Flipper Zero) Signal repeat, MiFare Classic etc
 - **Infrared perimeter bypass** Heat maps, infared spectral analysi
-- **Social engineering:** pretexting, tailgating, honey-potting phone, chatbot, mole
+- **Social engineering:** pretexting, tailgating, honey-potting, phone, chatbot, mole
 - Full engagement flow: **scope → authorization letter → execution → findings → client report**
 
 </td>
 <td width="50%" valign="top">
 
 ### 📡 RF, Wireless & Hardware
-- **SDR analysis** with HackRF One, RTL-SDR (1 MHz–6 GHz), HAM,
+- **SDR analysis** with HackRF One, RTL-SDR (1 MHz–6 GHz), HAM
 - **Sub-GHz** (CC1101), **2.4 GHz** (NRF24), Wi-Fi monitor mode
 - **Wardriving**, ADS-B / AIS tracking, spectrum sweeps
 - **Firmware:** dump, flash, emulate and analyze ESP32 / RP2040
@@ -96,7 +96,7 @@ I run **[Strikeback Tech](https://strikebacktech.com)**, a physical penetration 
 
 
 
-> **Safety-first by design.** Every tool I publish **enforces authorized scope by default**. No "scan anything" button, transmit locked to licensed amateur bands, and nothing logged against a target outside a signed engagement. Offensive work is only valuable when it's controlled and documented, and when given expressed written permissions.
+> **Safety-first by design.** Every tool I publish **enforces authorized scope by default**. No "scan anything" button, often many with safetys transmit locked to licensed amateur bands, and nothing logged against a target outside a signed engagement. Offensive work is only valuable when it's controlled and documented, and when given expressed written permissions.
 ## 🛠️ What kind of developer I am
 
 **A hardware-first, ship-everywhere builder.** I take an idea from a breadboard to a finished product and package it for **every platform people actually use**: the web (GitHub Pages / Cloudflare Workers), a **Windows/Linux desktop app** (Electron, PySide6), an **Android app** (Capacitor → APK / AAB for Google Play), a **flashable Raspberry Pi image** (pi-gen + GitHub Actions) and **native microcontroller firmware** (ESP32, RP2040). Dark red-and-black UIs, touch-first layouts, one-command installers and CI builds are my habits.
