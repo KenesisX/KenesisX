@@ -56,7 +56,7 @@ motto:      "I think therefore I am."
 
 I run **[Strikeback Tech](https://strikebacktech.com)**, a physical penetration testing and red team firm in Northern Colorado. My job is the gap most companies never test: the place where **a locked door, a camera, a badge reader and the person at the front desk** meet the network behind them, dismantle modify change disrupt damage delete and design. 
 
-When the tooling I needed didn't exist, I wrote it. This GitHub is the result: **many public projects** covering Raspberry Pi pentest platforms, ESP32 firmware emulation, software-defined radio, encrypted radio modems, scope-enforced engagement management, field sensor suites and a handheld game engine.
+**many public projects** covering Raspberry Pi pentest platforms, ESP32 firmware emulation, software-defined radio, encrypted radio modems, scope-enforced engagement management, field sensor suites and a handheld game engine.
 
 ---
 
@@ -68,7 +68,7 @@ When the tooling I needed didn't exist, I wrote it. This GitHub is the result: *
 
 ### 🚪 Physical & Red Team
 - **Covert entry:** lock bypass, magspoof, brute force keypad, door and latch attacks, pir sensor blinding
-- **Camera defeat** and CCTV blind-spot mapping, infared jamming, deauthentication, jammming
+- **Camera defeat** and CCTV blind-spot mapping, infared jamming, deauthentication, jammming, poisening
 - **NFC / RFID badge cloning** (Proxmark3, Flipper Zero) Signal repeat, MiFare Classic etc
 - **Infrared perimeter bypass** Heat maps, infared spectral analysi
 - **Social engineering:** pretexting, tailgating, honey-potting phone, chatbot, mole
@@ -78,16 +78,147 @@ When the tooling I needed didn't exist, I wrote it. This GitHub is the result: *
 <td width="50%" valign="top">
 
 ### 📡 RF, Wireless & Hardware
-- **SDR analysis** with HackRF One and RTL-SDR (1 MHz–6 GHz)
+- **SDR analysis** with HackRF One, RTL-SDR (1 MHz–6 GHz), HAM,
 - **Sub-GHz** (CC1101), **2.4 GHz** (NRF24), Wi-Fi monitor mode
 - **Wardriving**, ADS-B / AIS tracking, spectrum sweeps
 - **Firmware:** dump, flash, emulate and analyze ESP32 / RP2040
 - Custom **cyberdecks** and 3D-printed field kits (Bambu Lab A1 mini)
 - Network / web testing: recon, SQLi, hashcat, OWASP-style workflow
 
+
+
+
 </td>
 </tr>
 </table>
+
+<table><tr>
+1. SDR Types & Hardware Models
+
+• Receive-Only (RX) SDRs
+	• RTL-SDR Blog V4
+	• Nooelec NESDR SMArt v5
+	• Airspy R2 / Airspy Mini
+	• SDRplay RSP1B / RSPdx-R2
+	• Perseus SDR
+	• Elad FDM-S3
+• Half-Duplex Transceivers
+	• Great Scott Gadgets HackRF One
+	• YARD Stick One
+	• CC1111 USB Dongle
+• Full-Duplex Transceivers
+	• Analog Devices ADALM-PLUTO (PlutoSDR)
+	• Nuand bladeRF 2.0 micro (xA4 / xA9)
+	• Lime Microsystems LimeSDR Mini 2.0 / LimeSDR USB
+	• Ettus Research USRP B200 / B210 / B205mini
+	• CaribouLite RPi HAT
+• Direct-Sampling SDRs
+	• KiwiSDR 2
+	• Red Pitaya STEMlab 125-14
+	• Airspy HF+ Discovery
+	• FlexRadio FLEX-6400 / FLEX-6600
+	• Apache Labs ANAN-7000DLE / G2
+• Zero-IF (Direct-Conversion) SDRs
+	• ADALM-PLUTO
+	• HackRF One
+	• bladeRF 2.0 micro
+	• LimeSDR Mini 2.0
+	• USRP B210
+• Superheterodyne SDRs
+	• SDRplay RSPdx-R2 (Hybrid)
+	• Icom IC-7300 / IC-705 (Hybrid)
+	• Rohde & Schwarz EM100 / EB500
+	• Signal Hound BB60D / SM200C
+• USB Dongle SDRs
+	• RTL-SDR Blog V4
+	• Nooelec NESDR SMArt v5
+	• Airspy Mini
+	• LimeSDR Mini 2.0
+	• USRP B205mini-i
+• Desktop / Benchtop SDRs
+	• Ettus Research USRP N310 / X310 / X410
+	• FlexRadio FLEX-6600M / FLEX-8600
+	• SDRplay RSPduo
+	• Icom IC-9700 / IC-R8600
+• Standalone / Portable SDRs
+	• HackRF One + PortaPack H2 / H4M
+	• Malachite DSP2 / DSP3
+	• Malahit-DSP1
+	• Elecraft KX2 / KX3
+	• Icom IC-705
+• Networked / WebSDRs
+	• KiwiSDR 2
+	• OpenWebRX (Raspberry Pi + SDR)
+	• WebSDR Servers
+	• SpyServer Nodes (Airspy)
+	• Ettus USRP N210 / N320 (Ethernet/SFP+)
+• PCIe / Modular (PXIe/VPX) SDRs
+	• NI USRP-2974 / PXIe-5841
+	• Fairwaves XTRX (Mini PCIe)
+	• LimeNET PCIe
+	• Per Vices Cyan / Crimson TNG
+	• Epiq Solutions Sidekiq M.2 / X4
+• Multi-Channel / MIMO SDRs
+	• KrakenSDR (5-channel phase-coherent RX)
+	• SDRplay RSPduo (Dual tuner)
+	• Ettus USRP B210 (2x2 MIMO)
+	• Ettus USRP N310 (4x4 MIMO)
+	• Ettus USRP X410 (4x4 MIMO)
+	• Nuand bladeRF 2.0 micro (2x2 MIMO)
+	• LimeSDR USB (2x2 MIMO)
+• FPGA-Accelerated SDRs
+	• Ettus USRP X310 / X410 / N310
+	• Nuand bladeRF 2.0 micro xA9
+	• Red Pitaya STEMlab 125-14
+	• Per Vices Cyan
+	• Epiq Solutions Sidekiq X4
+• Tactical / Military & Avionics SDRs
+	• L3Harris Falcon III (AN/PRC-152A / AN/PRC-117G)
+	• L3Harris Falcon IV (AN/PRC-163 / AN/PRC-167)
+	• Thales AN/PRC-148 JEM / MBITR2
+	• General Dynamics AN/PRC-155
+	• Rohde & Schwarz SOVERON Series
+	• Collins Aerospace TruNet (AN/ARC-210)
+
+2. Grouped by Frequency Band
+
+• LF / MF / HF (30 kHz – 30 MHz)
+	• KiwiSDR 2
+	• Airspy HF+ Discovery
+	• Red Pitaya STEMlab 125-14
+	• Perseus SDR
+	• SDRplay RSPdx-R2
+	• RTL-SDR Blog V4 (Direct Sampling / Upconverter)
+	• FlexRadio FLEX-6400 / FLEX-6600
+	• Apache Labs ANAN Series
+• VHF / UHF (30 MHz – 1 GHz)
+	• RTL-SDR Blog V4
+	• Nooelec NESDR SMArt v5
+	• Airspy R2 / Airspy Mini
+	• KrakenSDR
+	• SDRplay RSP1B / RSPduo / RSPdx-R2
+	• HackRF One
+	• bladeRF 2.0 micro
+	• LimeSDR Mini 2.0
+	• USRP B200 / B210
+• L-Band / S-Band / C-Band / Microwave (1 GHz – 6 GHz)
+	• HackRF One (up to 6 GHz)
+	• ADALM-PLUTO (325 MHz – 3.8 GHz; extended to 6 GHz)
+	• bladeRF 2.0 micro (47 MHz – 6 GHz)
+	• LimeSDR Mini 2.0 (10 MHz – 3.5 GHz)
+	• Ettus USRP B210 (70 MHz – 6 GHz)
+	• Ettus USRP X310 / N310 (up to 6 GHz)
+	• Ettus USRP X410 (1 MHz – 7.2 GHz)
+	• Signal Hound SM200C (100 kHz – 20 GHz)
+• X-Band / Ku / K / Ka / mmWave (6 GHz – 40+ GHz)
+	• Signal Hound SM200C (up to 20 GHz)
+	• Signal Hound SM435C (up to 43.5 GHz)
+	• Per Vices Cyan (up to 18 GHz / 40 GHz configurations)
+	• NI mmWave Transceiver System (28 GHz / 39 GHz / 60 GHz)
+	• Ettus USRP X440 + mmWave Up/Downconverters
+</table>
+
+
 
 > **Safety-first by design.** Every tool I publish **enforces authorized scope by default**. No "scan anything" button, transmit locked to licensed amateur bands, and nothing logged against a target outside a signed engagement. Offensive work is only valuable when it's controlled and documented.
 
@@ -99,7 +230,11 @@ When the tooling I needed didn't exist, I wrote it. This GitHub is the result: *
 
 ## ⭐ Featured Projects
 
-<table>
+</td>
+</tr>
+</table>
+
+
 <tr>
 <td width="50%" valign="top" align="center">
 <a href="https://github.com/KenesisX/Kraken"><img src="https://raw.githubusercontent.com/KenesisX/Kraken/main/kraken-hero.jpg" width="100%" alt="Kraken"/></a>
