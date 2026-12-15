@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0c,50:7a0010,100:ff1744&height=210&section=header&text=KENESIS_X&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Jordan%20Kniffen%20%E2%80%A2%20Strikeback%20Tech%20LLC&descAlignY=60&descSize=20&animation=fadeIn" width="100%" alt="KenesisX banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0c,50:7a0010,100:ff1744&height=210&section=header&text=KENESIS_X&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Jordan%20Kniffen%20%E2%80%A2%20Strikeback%20Tech%20&descAlignY=60&descSize=20&animation=fadeIn" width="100%" alt="KenesisX banner"/>
 
 <a href="https://github.com/KenesisX">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2600&pause=700&color=FF1744&center=true&vCenter=true&width=760&lines=Offensive+Security+Engineer;Physical+Pentester+%2F+Red+Team+Operator;Hardware+%2B+RF+%2B+SDR+Hacker;Embedded+%26+Full-Stack+Tool+Builder." alt="Typing banner"/>
