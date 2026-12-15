@@ -1,5 +1,5 @@
 <!-- ═══════════════════════════════════════════════════════════════════════
-     KenesisX / Jordan Kniffen — Strikeback Tech LLC
+     KenesisX / Jordan Kniffen — Strikeback Tech
      Profile README. Every repo link + live deployment is listed below.
      ═══════════════════════════════════════════════════════════════════ -->
 
@@ -51,7 +51,7 @@ focus:      [physical pentesting, red teaming, social engineering, SDR / RF, IoT
 hardware:   [Raspberry Pi 5, Pi Zero 2 W, ESP32 / ESP8266, M5Stack Cardputer, CYD, RP2040, HackRF One, RTL-SDR V4, Flipper Zero, Proxmark3, CC1101, NRF24, Alfa AWUS036AC]
 os:         [Kali, Kali NetHunter, Parrot, Athena, Kodachi, BlackArch, Raspberry Pi OS, custom ARM64 images]
 also:       RYT-200 certified yoga teacher (ISSA, Feb 2025)
-motto:      "Know thy foe"
+motto:      "I think therefore I am."
 ```
 
 I run **[Strikeback Tech](https://strikebacktech.com)**, a physical penetration testing and red team firm in Northern Colorado. My job is the gap most companies never test: the place where **a locked door, a camera, a badge reader and the person at the front desk** meet the network behind them, dismantle modify change disrupt damage delete and design. 
