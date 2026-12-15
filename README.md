@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<!--
+
 **KenesisX/KenesisX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Kenesis_X
@@ -8,7 +8,6 @@ Strikebacktech
 
 <div align="center">
 
-```text
 ██╗  ██╗███████╗███╗   ██╗███████╗███████╗██╗███████╗██╗  ██╗
 ██║ ██╔╝██╔════╝████╗  ██║██╔════╝██╔════╝██║██╔════╝╚██╗██╔╝
 █████╔╝ █████╗  ██╔██╗ ██║█████╗  ███████╗██║███████╗ ╚███╔╝ 
@@ -18,7 +17,7 @@ Strikebacktech
       [ StrikeBackTech // PENTESTING • SDR • IoT • R&D ]
 ```
 
-[![Typing SVG](https://demolab.com)](https://git.io)
+Typing SVG](https://demolab.com)](https://git.io)
 
 [![GitHub Followers](https://shields.io)](https://github.com)
 [![GitHub Stars](https://shields.io)](https://github.com)
