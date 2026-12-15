@@ -85,9 +85,6 @@ I run **[Strikeback Tech](https://strikebacktech.com)**, a physical penetration 
 - Custom **cyberdecks** and 3D-printed field kits (Bambu Lab A1 mini)
 - Network / web testing: recon, SQLi, hashcat, OWASP-style workflow
 
-
-
-
 </td>
 </tr>
 </table>
@@ -95,8 +92,10 @@ I run **[Strikeback Tech](https://strikebacktech.com)**, a physical penetration 
 <table><tr>
 
 
-
+## ⭐ Disclaimer
 > **Safety-first by design.** Every tool I publish **enforces authorized scope by default**. No "scan anything" button, often many with safetys transmit locked to licensed amateur bands, and nothing logged against a target outside a signed engagement. Offensive work is only valuable when it's controlled and documented, and when given expressed written permissions.
+
+
 ## 🛠️ What kind of developer I am
 
 **A hardware-first, ship-everywhere builder.** I take an idea from a breadboard to a finished product and package it for **every platform people actually use**: the web (GitHub Pages / Cloudflare Workers), a **Windows/Linux desktop app** (Electron, PySide6), an **Android app** (Capacitor → APK / AAB for Google Play), a **flashable Raspberry Pi image** (pi-gen + GitHub Actions) and **native microcontroller firmware** (ESP32, RP2040). Dark red-and-black UIs, touch-first layouts, one-command installers and CI builds are my habits.
@@ -115,7 +114,7 @@ I run **[Strikeback Tech](https://strikebacktech.com)**, a physical penetration 
 <a href="https://github.com/KenesisX/Kraken"><img src="https://raw.githubusercontent.com/KenesisX/Kraken/main/kraken-hero.jpg" width="100%" alt="Kraken"/></a>
 
 ### 🐙 [Kraken](https://github.com/KenesisX/Kraken)
-Touch-first **Raspberry Pi 5 pentest, SDR and RF command deck**. 155 tools in 19 categories, a gqrx-class signal analyzer, GIS map with geofencing, device flasher, field notebook, stats and panic-lock. Scope-checked and logged.<br/>
+Touch-first **Raspberry Pi 5 pentest, SDR and RF command deck**. Hundredsof tools in numerous categories, a gqrx-class signal analyzer, GIS map with geofencing, device flasher, field notebook, stats and panic-lock. Scope-checked and logged.<br/>
 `Python` `JS` `Electron` `Capacitor` `pi-gen`
 
 <a href="https://github.com/KenesisX/Kraken"><img src="https://img.shields.io/badge/Code-repo-0a0a0c?style=flat-square&logo=github"/></a>
@@ -126,7 +125,8 @@ Touch-first **Raspberry Pi 5 pentest, SDR and RF command deck**. 155 tools in 19
 <a href="https://github.com/KenesisX/E2"><img src="https://raw.githubusercontent.com/KenesisX/E2/main/preview-e2-firmware.png" width="100%" alt="E2"/></a>
 
 ### 🧪 [E2: ESP32 Emulator](https://github.com/KenesisX/E2)
-*Ceci n'est pas un ESP32.* Runs **ESP32 / M5Stack / CYD firmware inside Raspberry Pi OS** using Espressif's official QEMU fork. Includes a firmware hub, Code Studio, module wiring lab (CC1101, NRF24, GPS, HackRF) and USB dump/flash/monitor tools.<br/>
+Runs **ESP32 / M5Stack / CYD firmware inside Raspberry Pi OS** using Espressif's official QEMU fork. 
+Includes a firmware hub, Code Studio, module wiring lab (CC1101, NRF24, GPS, HackRF) and USB dump/flash/monitor tools.<br/>
 `Python` `PySide6` `QEMU` `esptool`
 
 <a href="https://github.com/KenesisX/E2"><img src="https://img.shields.io/badge/Code-repo-0a0a0c?style=flat-square&logo=github"/></a>
