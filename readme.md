@@ -54,7 +54,7 @@ also:       RYT-200 certified yoga teacher (ISSA, Feb 2025)
 motto:      "If the tool doesn't exist, build it. If it isn't in scope, don't touch it."
 ```
 
-I run **[Strikeback Tech LLC](https://strikebacktech.com)**, a physical penetration testing and red team firm in Northern Colorado. My job is the gap most companies never test: the place where **a locked door, a camera, a badge reader and the person at the front desk** meet the network behind them.
+I run **[Strikeback Tech LLC](https://strikebacktech.com)**, a physical penetration testing and red team firm in Northern Colorado. My job is the gap most companies never test: the place where **a locked door, a camera, a badge reader and the person at the front desk** meet the network behind them, dismantle modify change disrupt damage delete and design. 
 
 When the tooling I needed didn't exist, I wrote it. This GitHub is the result: **19 public projects** covering Raspberry Pi pentest platforms, ESP32 firmware emulation, software-defined radio, encrypted radio modems, scope-enforced engagement management, field sensor suites and a handheld game engine.
 
