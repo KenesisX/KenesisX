@@ -267,7 +267,7 @@ A **Tamagotchi-style hacking companion** in the spirit of pwnagotchi and Bjorn. 
 
 ---
 
-## 💼 Hire Me / Résumé
+## 💼 Hire Me / Resume
 
 <div align="center">
 
@@ -276,20 +276,20 @@ A **Tamagotchi-style hacking companion** in the spirit of pwnagotchi and Bjorn. 
 
 </div>
 
-**I'm open to full-time, contract and remote roles** in Colorado (Front Range) or remote:
+**I'm open to full-time, contract and remote roles** in Colorado (Front Range - Denver Metropoliton Area) or remote:
 
 `Physical Penetration Tester / Red Team Operator` · `Hardware / IoT Security Researcher` · `RF / Wireless Security Engineer` · `Penetration Tester (network / web)` · `Security Tools Developer` · `Embedded / Firmware Developer` · `TSCM / Counter-Surveillance Technician` · `Security Awareness / Social Engineering Trainer` · `Physical Security Consultant`
 
 <details>
-<summary><b>📄 Résumé summary (click to expand)</b></summary>
+<summary><b>📄 Resume summary (click to expand)</b></summary>
 
 ### Jordan Kniffen
 **Offensive Security Engineer | Hardware & RF Security | Embedded Developer**<br/>
 Red Feather Lakes, CO · [github.com/KenesisX](https://github.com/KenesisX) · [strikebacktech.com](https://strikebacktech.com)
 
-**Summary:** Founder of Strikeback Tech LLC, a Northern Colorado physical penetration testing and red team firm. I work across the full offensive stack: physical access (lock bypass, camera defeat, NFC badge cloning, infrared perimeter bypass), social engineering, wireless and SDR analysis, and the software that ties it all together. I build and ship my own security tooling (19 public repositories), and every tool I publish enforces authorized scope by default.
+**Summary:** Founder of Strikeback Tech, a Northern Colorado physical penetration testing and red team firm. I work across the full offensive stack: physical access (lock bypass, camera defeat, NFC badge cloning, infrared perimeter bypass), social engineering, wireless and SDR analysis, and the software that ties it all together. I build and ship my own security tooling (19 public repositories), and every tool I publish enforces authorized scope by default.
 
-**Experience: Founder & Lead Security Engineer, Strikeback Tech LLC** *(Northern Colorado, satellite of CYA LLC)*
+**Experience: Founder & Lead Security Engineer, Strikeback Tech** *(Northern Colorado)*
 - Founded and run a physical pentest and red team firm: camera defeat, lock bypass, NFC badge cloning, IR perimeter bypass and social engineering assessments
 - Design, build and sell ESP32, ESP8266 and Raspberry Pi security hardware tools
 - Built in-house tooling for engagement management, RF analysis and reporting, so findings go straight from field notes to client-ready reports
@@ -343,6 +343,6 @@ Red Feather Lakes, CO · [github.com/KenesisX](https://github.com/KenesisX) · [
 
 </div>
 
-> ⚖️ **Ethics:** All tooling on this profile is for **authorized security testing, education and research only**. Engagements require written authorization and a defined scope.
+> ⚖️ **Ethics:** All tooling on this profile is for **authorized security testing, education and research only**. Engagements require written authorization and a defined scope. For educational and legal purposes onlu.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff1744,50:7a0010,100:0a0a0c&height=120&section=footer" width="100%" alt="footer"/>
