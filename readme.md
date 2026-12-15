@@ -67,11 +67,11 @@ When the tooling I needed didn't exist, I wrote it. This GitHub is the result: *
 <td width="50%" valign="top">
 
 ### 🚪 Physical & Red Team
-- **Covert entry:** lock bypass, door and latch attacks
-- **Camera defeat** and CCTV blind-spot mapping
-- **NFC / RFID badge cloning** (Proxmark3, Flipper Zero)
-- **Infrared perimeter bypass**
-- **Social engineering:** pretexting, tailgating, phone and in-person
+- **Covert entry:** lock bypass, magspoof, brute force keypad, door and latch attacks, pir sensor blinding
+- **Camera defeat** and CCTV blind-spot mapping, infared jamming, deauthentication, jammming
+- **NFC / RFID badge cloning** (Proxmark3, Flipper Zero) Signal repeat, MiFare Classic etc
+- **Infrared perimeter bypass** Heat maps, infared spectral analysi
+- **Social engineering:** pretexting, tailgating, honey-potting phone, chatbot, mole
 - Full engagement flow: **scope → authorization letter → execution → findings → client report**
 
 </td>
